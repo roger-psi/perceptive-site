@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Perceptive Systems — Plain-English read-backs on bid addenda</title>
+<meta name="description" content="Public-works subcontractors get a plain-English read-back on any bid addendum: what changed, which forms it touched, which deadlines moved, and what to re-check before submitting.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#17284A;
+    --navy-deep:#101C36;
+    --cream:#FAF5EA;
+    --gold:#C79A3B;
+    --gold-soft:#E4C583;
+    --tint:#EAF0F8;
+    --slate:#2B3242;
+    --slate-soft:#5A6376;
+    --white:#FFFFFF;
+    --rule:#D9CFBC;
+    --maxw:1080px;
+  }
+
+  *{box-sizing:border-box;}
+
+  html{scroll-behavior:smooth;}
+
+  body{
+    margin:0;
+    font-family:'Archivo',system-ui,-apple-system,'Segoe UI',sans-serif;
+    color:var(--slate);
+    background:var(--white);
+    font-size:17px;
+    line-height:1.62;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .wrap{
+    max-width:var(--maxw);
+    margin:0 auto;
+    padding:0 28px;
+  }
+
+  /* ---------- utility type ---------- */
+  .eyebrow{
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-size:12px;
+    font-weight:500;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    margin:0 0 18px;
+  }
+
+  .mono{
+    font-family:'IBM Plex Mono',ui-monospace,monospace;
+    font-size:13.5px;
+    letter-spacing:.01em;
+  }
+
+  h1,h2,h3{
+    font-weight:700;
+    letter-spacing:-.022em;
+    line-height:1.12;
+    margin:0;
+  }
+
+  /* ---------- signature: revision mark ---------- */
+  .delta{
+    display:inline-block;
+    width:0;height:0;
+    border-left:6px solid transparent;
+    border-right:6px solid transparent;
+    border-bottom:10px solid var(--gold);
+    margin-right:2px;
+  }
+
+  .revbar{
+    position:relative;
+    padding-left:22px;
+  }
+  .revbar::before{
+    content:"";
+    position:absolute;
+    left:0; top:4px; bottom:4px;
+    width:3px;
+    background:var(--gold);
+    transform-origin:top center;
+  }
+
+  /* ---------- header ---------- */
+  header.site{
+    background:var(--navy);
+    border-bottom:1px solid rgba(255,255,255,.10);
+  }
+  .bar{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+    padding:20px 0;
+  }
+  .brand{
+    display:flex;
+    align-items:center;
+    gap:11px;
+    color:var(--white);
+    text-decoration:none;
+    font-weight:600;
+    font-size:17px;
+    letter-spacing:-.01em;
+  }
+  .brandmark{
+    width:34px;height:34px;
+    border:1px solid rgba(255,255,255,.28);
+    display:flex;align-items:center;justify-content:center;
+    flex:0 0 auto;
+  }
+
+  /* ---------- buttons ---------- */
+  .btn{
+    display:inline-block;
+    font-family:'Archivo',sans-serif;
+    font-weight:600;
+    font-size:15.5px;
+    letter-spacing:-.005em;
+    padding:13px 22px;
+    text-decoration:none;
+    border:1.5px solid transparent;
+    cursor:pointer;
+    transition:background-color .16s ease, color .16s ease, border-color .16s ease;
+  }
+  .btn-gold{background:var(--gold);color:#1A1408;border-color:var(--gold);}
+  .btn-gold:hover{background:var(--gold-soft);border-color:var(--gold-soft);}
+  .btn-ghost{background:transparent;color:var(--white);border-color:rgba(255,255,255,.42);}
+  .btn-ghost:hover{border-color:var(--white);background:rgba(255,255,255,.07);}
+  .btn-sm{padding:10px 17px;font-size:14.5px;}
+
+  a:focus-visible,.btn:focus-visible{
+    outline:2px solid var(--gold-soft);
+    outline-offset:3px;
+  }
+
+  /* ---------- hero ---------- */
+  .hero{
+    background:var(--navy);
+    color:var(--white);
+    padding:76px 0 84px;
+  }
+  .hero h1{
+    font-size:clamp(35px,5.6vw,60px);
+    max-width:14.5ch;
+    margin-bottom:24px;
+  }
+  .hero .sub{
+    font-size:19px;
+    line-height:1.6;
+    color:rgba(255,255,255,.80);
+    max-width:60ch;
+    margin:0 0 30px;
+  }
+  .promise{
+    border-left:3px solid var(--gold);
+    padding:2px 0 2px 16px;
+    margin:0 0 34px;
+    max-width:56ch;
+    color:var(--white);
+  }
+  .promise strong{font-weight:600;}
+  .promise span{display:block;color:rgba(255,255,255,.62);margin-top:3px;}
+  .cta-row{
+    display:flex;
+    flex-wrap:wrap;
+    gap:13px;
+    margin-bottom:22px;
+  }
+  .fineprint{
+    font-size:14.5px;
+    color:rgba(255,255,255,.58);
+    max-width:62ch;
+    margin:0;
+  }
+
+  /* ---------- sections ---------- */
+  section{padding:78px 0;}
+  .sec-cream{background:var(--cream);}
+  .sec-white{background:var(--white);}
+
+  .sec-head{margin-bottom:44px;}
+  .sec-head h2{
+    font-size:clamp(27px,3.4vw,38px);
+    color:var(--navy);
+    margin-bottom:12px;
+  }
+  .sec-head p{
+    font-size:18px;
+    color:var(--slate-soft);
+    max-width:58ch;
+    margin:0;
+  }
+
+  /* ---------- what you get ---------- */
+  .tiles{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(248px,1fr));
+    gap:2px;
+    background:var(--rule);
+    border:1px solid var(--rule);
+  }
+  .tile{
+    background:var(--tint);
+    padding:28px 26px 30px;
+  }
+  .tile .num{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.1em;
+    color:var(--gold);
+    display:block;
+    margin-bottom:10px;
+  }
+  .tile p{
+    margin:0;
+    font-size:16.5px;
+    font-weight:500;
+    color:var(--navy);
+    line-height:1.45;
+  }
+
+  /* ---------- how it works ---------- */
+  .steps{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+    gap:38px;
+  }
+  .step .idx{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    font-weight:600;
+    color:var(--gold);
+    letter-spacing:.1em;
+    display:block;
+    padding-bottom:12px;
+    border-bottom:1px solid var(--rule);
+    margin-bottom:16px;
+  }
+  .step h3{
+    font-size:20px;
+    color:var(--navy);
+    margin-bottom:9px;
+  }
+  .step p{margin:0;color:var(--slate-soft);font-size:16.5px;}
+
+  /* ---------- safety list ---------- */
+  .safelist{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+    gap:30px 44px;
+  }
+  .safelist p{
+    margin:0;
+    font-size:16.5px;
+    line-height:1.55;
+    color:var(--slate);
+  }
+
+  /* ---------- pricing ---------- */
+  .pricecard{
+    background:var(--navy);
+    color:var(--white);
+    padding:44px 40px;
+    max-width:560px;
+    border-top:4px solid var(--gold);
+  }
+  .pricecard .label{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;
+    font-weight:600;
+    letter-spacing:.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+    display:block;
+    margin-bottom:18px;
+  }
+  .amount{
+    display:flex;
+    align-items:baseline;
+    gap:14px;
+    flex-wrap:wrap;
+    margin-bottom:16px;
+  }
+  .amount .fig{
+    font-size:58px;
+    font-weight:700;
+    letter-spacing:-.03em;
+    line-height:1;
+    color:var(--white);
+  }
+  .amount .note{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:13px;
+    color:rgba(255,255,255,.62);
+  }
+  .pricecard .terms{
+    color:rgba(255,255,255,.82);
+    font-size:16.5px;
+    margin:0 0 28px;
+    padding-left:16px;
+    border-left:3px solid var(--gold);
+  }
+  .pricecard .confirm{
+    font-size:14.5px;
+    color:rgba(255,255,255,.58);
+    margin:20px 0 0;
+    max-width:52ch;
+  }
+
+  /* ---------- footer ---------- */
+  footer.site{
+    background:var(--navy-deep);
+    color:rgba(255,255,255,.62);
+    padding:52px 0 46px;
+    font-size:14.5px;
+    line-height:1.62;
+  }
+  footer.site .disclaimer{
+    max-width:74ch;
+    margin:0 0 28px;
+    padding-left:16px;
+    border-left:2px solid rgba(199,154,59,.55);
+  }
+  .footrow{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px 30px;
+    align-items:center;
+    padding-top:24px;
+    border-top:1px solid rgba(255,255,255,.13);
+  }
+  footer.site a{color:var(--gold-soft);text-decoration:none;}
+  footer.site a:hover{text-decoration:underline;}
+
+  /* ---------- motion ---------- */
+  @media (prefers-reduced-motion:no-preference){
+    .reveal .revbar::before,
+    .reveal.revbar::before{
+      transform:scaleY(0);
+      transition:transform .5s cubic-bezier(.2,.7,.3,1);
+    }
+    .reveal.in .revbar::before,
+    .reveal.in.revbar::before{transform:scaleY(1);}
+  }
+
+  @media (max-width:620px){
+    body{font-size:16.5px;}
+    .hero{padding:56px 0 62px;}
+    section{padding:58px 0;}
+    .pricecard{padding:34px 26px;}
+    .amount .fig{font-size:48px;}
+  }
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <span class="brandmark"><span class="delta" aria-hidden="true"></span></span>
+      Perceptive Systems
+    </a>
+    <a class="btn btn-ghost btn-sm" href="read-back-sample-deadline.html">See a sample</a>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap">
+      <p class="eyebrow">Public-works bid support</p>
+      <h1>Don't lose a bid to a change you didn't see.</h1>
+      <p class="sub">Perceptive Systems gives public-works subcontractors a plain-English read-back on any bid addendum — what changed, which forms it touched, and what to re-check before you submit. A real person reviews every one.</p>
+
+      <div class="promise mono">
+        <strong>Same business day if received before 11am Central, next morning otherwise.</strong>
+        <span>Weekends included during the founding period.</span>
+      </div>
+
+      <div class="cta-row">
+        <a class="btn btn-gold" href="read-back-sample-deadline.html">See a sample</a>
+        <a class="btn btn-ghost" href="https://tally.so/r/NpvQBb">Start a Bid Change Brief — $99</a>
+      </div>
+
+      <p class="fineprint">Secure upload. I don't use your files to train anything, and I delete them once your Brief is delivered.</p>
+    </div>
+  </section>
+
+  <section class="sec-cream">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>What you get</h2>
+        <p>A plain-English summary of one bid addendum.</p>
+      </div>
+      <div class="tiles">
+        <div class="tile"><span class="num">01</span><p>What changed that matters</p></div>
+        <div class="tile"><span class="num">02</span><p>Which forms and acknowledgments it touched</p></div>
+        <div class="tile"><span class="num">03</span><p>Which deadlines moved</p></div>
+        <div class="tile"><span class="num">04</span><p>Scope and pricing items your estimator should re-check</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>How it works</h2>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="idx">STEP 1</span>
+          <h3>Send one addendum</h3>
+          <p>Through a secure upload — never an email attachment with your pricing.</p>
+        </div>
+        <div class="step">
+          <span class="idx">STEP 2</span>
+          <h3>I organize and flag it</h3>
+          <p>A real person reviews every one. No black box.</p>
+        </div>
+        <div class="step">
+          <span class="idx">STEP 3</span>
+          <h3>You get your Brief</h3>
+          <p>Same business day if received before 11am Central, next morning otherwise. Plain English. You make the final call.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-cream">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Why it's safe to send me your bid</h2>
+      </div>
+      <div class="safelist">
+        <p class="revbar reveal">Secure upload only. I don't use your files to train anything, and I delete them once your Brief is delivered.</p>
+        <p class="revbar reveal">I never work both sides of the same bid.</p>
+        <p class="revbar reveal">A redaction guide comes with every job, so you can pull your bid number before sending.</p>
+        <p class="revbar reveal">Organization support — not legal, tax, engineering, bonding, or estimating advice. The source document governs. No bid outcome is guaranteed.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec-white">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Try it on one bid.</h2>
+        <p>No subscription. No software to learn. One addendum, one clear read-back.</p>
+      </div>
+
+      <div class="pricecard">
+        <span class="label">Bid Change Brief</span>
+        <div class="amount">
+          <span class="fig">$99</span>
+          <span class="note">founding rate · settles at $147</span>
+        </div>
+        <p class="terms">One addendum. Same business day if received before 11am Central, next morning otherwise.</p>
+        <a class="btn btn-gold" href="https://tally.so/r/NpvQBb">Start a Bid Change Brief</a>
+        <p class="confirm">Send the addendum first. I'll confirm I can take it and that I'm not working the other side of that bid, then send you a payment link. Before you upload, you'll confirm: “I'll verify everything myself before submission.”</p>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <p class="disclaimer">Perceptive Systems provides administrative organization support. It is not legal, tax, engineering, bonding, insurance, or estimating advice. The source document governs. Perceptive Systems does not guarantee bid compliance, responsiveness, or award.</p>
+    <div class="footrow mono">
+      <span>Perceptive Systems</span>
+      <a href="mailto:roger@perceptive-systems.com">roger@perceptive-systems.com</a>
+      <span>2757 Trasbin Ct, Thompsons Station, TN 37179-2322</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('in'); });
+    return;
+  }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  },{threshold:.25});
+  document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bid Change Brief — Real Sample (Deadline) — Perceptive Systems</title>
+<meta name="description" content="A Bid Change Brief drafted from a genuine public addendum that moved the bid date and added a document missing from the original package.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#17284A; --navy-deep:#101C36; --cream:#FAF5EA; --gold:#C79A3B;
+    --gold-soft:#E4C583; --tint:#EAF0F8; --slate:#2B3242; --slate-soft:#5A6376;
+    --white:#FFFFFF; --rule:#D9CFBC;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Archivo',system-ui,-apple-system,sans-serif;color:var(--slate);background:var(--cream);font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:800px;margin:0 auto;padding:0 26px;}
+  .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;}
+  h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.16;margin:0;}
+  a{color:var(--navy);}
+  .delta{display:inline-block;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid var(--gold);margin-right:2px;}
+  header.site{background:var(--navy);}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;}
+  .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:600;font-size:16.5px;}
+  .brandmark{width:32px;height:32px;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+  .back{color:var(--gold-soft);text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:13px;}
+  .back:hover{text-decoration:underline;}
+  .banner{background:var(--gold);color:#1A1408;font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:600;letter-spacing:.02em;text-align:center;padding:11px 26px;line-height:1.5;}
+  .doc{background:var(--white);border:1px solid var(--rule);margin:38px 0 46px;padding:0;}
+  .doc-head{background:var(--navy);color:#fff;padding:34px 38px 30px;}
+  .doc-head .kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;}
+  .doc-head h1{font-size:clamp(23px,3.6vw,30px);margin-bottom:18px;}
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 26px;font-family:'IBM Plex Mono',monospace;font-size:13px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);}
+  .meta span{display:block;color:rgba(255,255,255,.55);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px;}
+  .meta div{color:#fff;}
+  .doc-body{padding:34px 38px 40px;}
+  .notice{background:var(--tint);border-left:3px solid var(--navy);padding:20px 22px;font-size:15px;line-height:1.58;margin:0 0 34px;}
+  .notice p{margin:0 0 11px;}
+  .notice p:last-child{margin-bottom:0;}
+  .notice strong{color:var(--navy);}
+  h2.sec{font-size:13px;font-family:'IBM Plex Mono',monospace;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);padding-bottom:9px;border-bottom:1px solid var(--rule);margin:38px 0 22px;}
+  h2.sec:first-of-type{margin-top:0;}
+  .lede{font-size:17.5px;line-height:1.6;color:var(--slate);margin:0;}
+  .item{position:relative;padding-left:22px;margin-bottom:24px;}
+  .item::before{content:"";position:absolute;left:0;top:5px;bottom:3px;width:3px;background:var(--gold);}
+  .item h3{font-size:17.5px;color:var(--navy);margin-bottom:5px;}
+  .item p{margin:0;color:var(--slate);}
+  .item .where{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--slate-soft);display:block;margin-top:6px;}
+  table.dates{width:100%;border-collapse:collapse;font-size:15.5px;}
+  table.dates th{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate-soft);font-weight:600;padding:0 14px 9px 0;border-bottom:1px solid var(--rule);}
+  table.dates td{padding:12px 14px 12px 0;border-bottom:1px solid #EDE6D8;vertical-align:top;}
+  table.dates td.now{color:var(--navy);font-weight:600;font-family:'IBM Plex Mono',monospace;font-size:14px;}
+  ol.recheck{margin:0;padding-left:22px;}
+  ol.recheck li{margin-bottom:13px;padding-left:5px;}
+  ol.recheck li::marker{color:var(--gold);font-weight:700;font-family:'IBM Plex Mono',monospace;font-size:14px;}
+  .closing{margin-top:38px;padding-top:24px;border-top:1px solid var(--rule);font-size:15px;color:var(--slate-soft);}
+  .cta{background:var(--navy);color:#fff;padding:34px 38px;margin-bottom:56px;border-top:4px solid var(--gold);}
+  .cta h2{font-size:23px;margin-bottom:10px;}
+  .cta p{color:rgba(255,255,255,.78);margin:0 0 22px;max-width:56ch;font-size:16.5px;}
+  .btn{display:inline-block;font-weight:600;font-size:15.5px;padding:13px 22px;text-decoration:none;border:1.5px solid var(--gold);background:var(--gold);color:#1A1408;transition:background-color .16s ease,border-color .16s ease;}
+  .btn:hover{background:var(--gold-soft);border-color:var(--gold-soft);}
+  a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px;}
+  footer.site{background:var(--navy-deep);color:rgba(255,255,255,.62);padding:44px 0 40px;font-size:14px;line-height:1.6;}
+  footer.site .disclaimer{max-width:74ch;margin:0 0 24px;padding-left:16px;border-left:2px solid rgba(199,154,59,.55);}
+  .footrow{display:flex;flex-wrap:wrap;gap:9px 28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);font-family:'IBM Plex Mono',monospace;font-size:13px;}
+  footer.site a{color:var(--gold-soft);text-decoration:none;}
+  footer.site a:hover{text-decoration:underline;}
+  @media (max-width:620px){.doc-head{padding:26px 22px 24px;}.doc-body{padding:26px 22px 32px;}.cta{padding:26px 22px;}}
+  @media print{header.site,.banner,.cta,.back{display:none;}body{background:#fff;}.doc{border:none;margin:0;}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <span class="brandmark"><span class="delta" aria-hidden="true"></span></span>
+      Perceptive Systems
+    </a>
+    <a class="back" href="index.html">← Back</a>
+  </div>
+</header>
+
+<div class="banner">REAL PUBLIC ADDENDUM — drafted from City of Memphis Addendum No. 5, T.E. Maxson WWTF Lagoon 5 Renovation (Project SW02011), a public document, shown here as a demonstration</div>
+
+<div class="wrap">
+
+  <article class="doc">
+    <div class="doc-head">
+      <p class="kicker">Bid Change Brief</p>
+      <h1>Addendum No. 5 — Lagoon 5 Renovation, T.E. Maxson Wastewater Treatment Facility</h1>
+      <div class="meta">
+        <div><span>Source document</span>Addendum No. 5, incl. Q&amp;A + one spec section</div>
+        <div><span>Project</span>City of Memphis SW02011</div>
+        <div><span>Read-back prepared for</span>A site / earthwork sub or bidding prime</div>
+        <div><span>Revised bid date</span>2:00 PM, May 14, 2025</div>
+      </div>
+    </div>
+
+    <div class="doc-body">
+
+      <div class="notice">
+        <p><strong>About this document.</strong> This is a plain-English summary prepared to help you organize and flag items in the source addendum. It is a reading aid for your team.</p>
+        <p><strong>The source document governs.</strong> Where this summary and the source document differ, the source document controls. Confirm every item against the original before you rely on it or submit anything.</p>
+        <p>This summary flags what I found on review. It is not a statement that nothing else changed. Items not flagged here have not been cleared.</p>
+        <p>This is organization support. It is not legal, tax, engineering, bonding, insurance, or estimating advice, and it is not a review of your pricing or your bid strategy. Perceptive Systems does not represent that any bid, form, or submission meets any agency's requirements, and does not guarantee any bid outcome.</p>
+        <p>Every summary is reviewed line by line by a person before delivery.</p>
+      </div>
+
+      <h2 class="sec">The short version</h2>
+      <p class="lede">The headline is a moved bid date — but the reason to care isn't the date, it's what rode in with it. An entire specification section that governs your temporary-facilities and general-conditions costs was left out of the original bid documents and is being added now. If you priced the original package, you probably didn't carry these costs. There's also a disposal-capacity risk that the answers acknowledge but don't fully resolve.</p>
+
+      <h2 class="sec">What changed that matters</h2>
+
+      <div class="item">
+        <h3>A full specification section was missing from the original documents — and is now added</h3>
+        <p>Section 01500, Temporary Facilities and Controls, was inadvertently omitted from the initial contract documents and is attached to this addendum. It's not boilerplate you can wave off — it puts a stack of costs squarely on the contractor: all temporary water and power, sanitary facilities, maintenance of traffic including temporary bridges and detours, barricades and lighting, site security, and dust, erosion, and pollution control. If your original number didn't carry a general-conditions line for these, it's light. Re-check that line against this section.</p>
+        <span class="where">Attachment 2 · Specification Section 01500</span>
+      </div>
+
+      <div class="item">
+        <h3>The disposal plan carries an unresolved capacity risk</h3>
+        <p>A bidder flagged that the preferred on-site disposal route depends on material testing that won't be available until after the bid is due, and that the backup landfill is capped at roughly 50–75 tons per day of biosolids — which could stretch the schedule and drive the price up. The Owner's answer is that they're reasonably confident the material will pass, and if it doesn't, they will consider adjustments to the contract. That's a real risk sitting on your side of the line with a soft, undefined contingency behind it. Price it with eyes open.</p>
+        <span class="where">Q&amp;A item on disposal / monofil testing</span>
+      </div>
+
+      <div class="item">
+        <h3>All testing is the contractor's responsibility</h3>
+        <p>Unless the plans and specifications specifically say otherwise, testing is on you — including the soil verification tied to which excavated clay can go into the dam embankments versus the spoil pile. The Owner reserves the right to run its own testing, but that doesn't relieve yours.</p>
+        <span class="where">Q&amp;A items on testing responsibility and dam/embankment soils</span>
+      </div>
+
+      <div class="item">
+        <h3>Sludge is paid by the ton, and you supply the scales</h3>
+        <p>Removal is measured by weight, and the Owner will not provide weighing equipment — the dewatering and dry-tonnage measurement, including scales or tare tickets, is the contractor's to arrange. Make sure that logistics cost is in your number, not assumed to be the Owner's.</p>
+        <span class="where">Q&amp;A item on sludge measurement</span>
+      </div>
+
+      <div class="item">
+        <h3>The lagoon stays in service — you plug the incoming pipe</h3>
+        <p>Lagoon 5 is still active, and the incoming sludge pipe is to be plugged by the contractor as part of the work. Confirm that's sequenced and priced.</p>
+        <span class="where">Q&amp;A item on lagoon service / incoming pipe</span>
+      </div>
+
+      <h2 class="sec">Forms and submissions it touched</h2>
+
+      <div class="item">
+        <h3>Wage rates live in an earlier addendum — make sure you have it</h3>
+        <p>A bidder asked to verify the wage rates; the answer points back to Addendum No. 2, issued earlier. If your team came onto this bid after that addendum, confirm you've pulled the wage determination from it — this is federally funded work, and that determination governs your labor pricing.</p>
+        <span class="where">Q&amp;A item on wage rates → refers to Addendum No. 2</span>
+      </div>
+
+      <div class="item">
+        <h3>The added section becomes part of the contract documents</h3>
+        <p>Section 01500 isn't informational — once issued with this addendum it's part of what you're bidding and building. Acknowledge this addendum on your bid form; a bid that fails to acknowledge an issued addendum can be rejected.</p>
+        <span class="where">Addendum cover language</span>
+      </div>
+
+      <h2 class="sec">Deadlines that moved</h2>
+      <table class="dates">
+        <thead><tr><th>Item</th><th>Revised to</th></tr></thead>
+        <tbody>
+          <tr><td>Bid due</td><td class="now">2:00 PM, May 14, 2025</td></tr>
+          <tr><td>Question deadline for plan holders</td><td class="now">5:00 PM, May 2, 2025</td></tr>
+          <tr><td>Final addendum to be issued</td><td class="now">No later than May 7, 2025</td></tr>
+        </tbody>
+      </table>
+      <p style="margin:18px 0 0;color:var(--slate-soft);font-size:15px;">The extra time is the Owner's way of giving you room to react to the added section and the open items above. Move your internal deadlines forward to match — and note the final addendum lands May 7, so leave room to absorb one more round before bid.</p>
+
+      <h2 class="sec">Re-check before you submit</h2>
+      <ol class="recheck">
+        <li>Add the temporary-facilities and general-conditions costs from Section 01500 if your original number didn't carry them — this is the item most likely to have been priced at zero.</li>
+        <li>Pressure-test your disposal plan and its contingency against the 50–75 ton/day landfill cap; the Owner's fallback is not firmly defined.</li>
+        <li>Confirm testing costs — including soil verification for the embankments — are in your number.</li>
+        <li>Confirm you've pulled the wage determination from Addendum No. 2.</li>
+        <li>Account for sludge weighing (scales or tare tickets) as your cost, not the Owner's.</li>
+        <li>Reset every internal deadline to the May 14 bid date, and leave room for the May 7 final addendum.</li>
+        <li>Acknowledge all issued addenda on the bid form.</li>
+      </ol>
+
+      <p class="closing">Questions on anything above, reply and I'll point you to the exact question or section in the source document. How you price the disposal risk and the added general conditions is your call — I've flagged it, not decided it.</p>
+
+    </div>
+  </article>
+
+  <div class="cta">
+    <h2>Want this on your addendum?</h2>
+    <p>Send one addendum and get a Brief like this back. Same business day if received before 11am Central, next morning otherwise. Weekends included during the founding period.</p>
+    <a class="btn" href="https://tally.so/r/NpvQBb">Start a Bid Change Brief — $99</a>
+  </div>
+
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <p class="disclaimer">Perceptive Systems provides administrative organization support. It is not legal, tax, engineering, bonding, insurance, or estimating advice. The source document governs. Perceptive Systems does not guarantee bid compliance, responsiveness, or award.</p>
+    <div class="footrow">
+      <span>Perceptive Systems</span>
+      <a href="mailto:roger@perceptive-systems.com">roger@perceptive-systems.com</a>
+      <span>2757 Trasbin Ct, Thompsons Station, TN 37179-2322</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
