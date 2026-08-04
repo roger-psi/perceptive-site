@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bid Change Brief — Real Sample (Clarifications) — Perceptive Systems</title>
+<meta name="description" content="A Bid Change Brief drafted from a genuine public addendum where the bid date did not move — the changes were deletions, removed alternates, and a section-numbering discrepancy worth confirming.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#17284A; --navy-deep:#101C36; --cream:#FAF5EA; --gold:#C79A3B;
+    --gold-soft:#E4C583; --tint:#EAF0F8; --slate:#2B3242; --slate-soft:#5A6376;
+    --white:#FFFFFF; --rule:#D9CFBC;
+  }
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:'Archivo',system-ui,-apple-system,sans-serif;color:var(--slate);background:var(--cream);font-size:16.5px;line-height:1.62;-webkit-font-smoothing:antialiased;}
+  .wrap{max-width:800px;margin:0 auto;padding:0 26px;}
+  .mono{font-family:'IBM Plex Mono',ui-monospace,monospace;}
+  h1,h2,h3{font-weight:700;letter-spacing:-.02em;line-height:1.16;margin:0;}
+  a{color:var(--navy);}
+  .delta{display:inline-block;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid var(--gold);margin-right:2px;}
+  header.site{background:var(--navy);}
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:18px 0;}
+  .brand{display:flex;align-items:center;gap:11px;color:#fff;text-decoration:none;font-weight:600;font-size:16.5px;}
+  .brandmark{width:32px;height:32px;border:1px solid rgba(255,255,255,.28);display:flex;align-items:center;justify-content:center;flex:0 0 auto;}
+  .back{color:var(--gold-soft);text-decoration:none;font-family:'IBM Plex Mono',monospace;font-size:13px;}
+  .back:hover{text-decoration:underline;}
+  .banner{background:var(--gold);color:#1A1408;font-family:'IBM Plex Mono',monospace;font-size:12.5px;font-weight:600;letter-spacing:.02em;text-align:center;padding:11px 26px;line-height:1.5;}
+  .doc{background:var(--white);border:1px solid var(--rule);margin:38px 0 46px;padding:0;}
+  .doc-head{background:var(--navy);color:#fff;padding:34px 38px 30px;}
+  .doc-head .kicker{font-family:'IBM Plex Mono',monospace;font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin:0 0 14px;}
+  .doc-head h1{font-size:clamp(23px,3.6vw,30px);margin-bottom:18px;}
+  .meta{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px 26px;font-family:'IBM Plex Mono',monospace;font-size:13px;padding-top:18px;border-top:1px solid rgba(255,255,255,.16);}
+  .meta span{display:block;color:rgba(255,255,255,.55);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;margin-bottom:3px;}
+  .meta div{color:#fff;}
+  .doc-body{padding:34px 38px 40px;}
+  .notice{background:var(--tint);border-left:3px solid var(--navy);padding:20px 22px;font-size:15px;line-height:1.58;margin:0 0 34px;}
+  .notice p{margin:0 0 11px;}
+  .notice p:last-child{margin-bottom:0;}
+  .notice strong{color:var(--navy);}
+  h2.sec{font-size:13px;font-family:'IBM Plex Mono',monospace;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);padding-bottom:9px;border-bottom:1px solid var(--rule);margin:38px 0 22px;}
+  h2.sec:first-of-type{margin-top:0;}
+  .lede{font-size:17.5px;line-height:1.6;color:var(--slate);margin:0;}
+  .item{position:relative;padding-left:22px;margin-bottom:24px;}
+  .item::before{content:"";position:absolute;left:0;top:5px;bottom:3px;width:3px;background:var(--gold);}
+  .item h3{font-size:17.5px;color:var(--navy);margin-bottom:5px;}
+  .item p{margin:0;color:var(--slate);}
+  .item .where{font-family:'IBM Plex Mono',monospace;font-size:12.5px;color:var(--slate-soft);display:block;margin-top:6px;}
+  table.dates{width:100%;border-collapse:collapse;font-size:15.5px;}
+  table.dates th{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--slate-soft);font-weight:600;padding:0 14px 9px 0;border-bottom:1px solid var(--rule);}
+  table.dates td{padding:12px 14px 12px 0;border-bottom:1px solid #EDE6D8;vertical-align:top;}
+  table.dates td.now{color:var(--navy);font-weight:600;font-family:'IBM Plex Mono',monospace;font-size:14px;}
+  ol.recheck{margin:0;padding-left:22px;}
+  ol.recheck li{margin-bottom:13px;padding-left:5px;}
+  ol.recheck li::marker{color:var(--gold);font-weight:700;font-family:'IBM Plex Mono',monospace;font-size:14px;}
+  .closing{margin-top:38px;padding-top:24px;border-top:1px solid var(--rule);font-size:15px;color:var(--slate-soft);}
+  .cta{background:var(--navy);color:#fff;padding:34px 38px;margin-bottom:56px;border-top:4px solid var(--gold);}
+  .cta h2{font-size:23px;margin-bottom:10px;}
+  .cta p{color:rgba(255,255,255,.78);margin:0 0 22px;max-width:56ch;font-size:16.5px;}
+  .btn{display:inline-block;font-weight:600;font-size:15.5px;padding:13px 22px;text-decoration:none;border:1.5px solid var(--gold);background:var(--gold);color:#1A1408;transition:background-color .16s ease,border-color .16s ease;}
+  .btn:hover{background:var(--gold-soft);border-color:var(--gold-soft);}
+  a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold-soft);outline-offset:3px;}
+  footer.site{background:var(--navy-deep);color:rgba(255,255,255,.62);padding:44px 0 40px;font-size:14px;line-height:1.6;}
+  footer.site .disclaimer{max-width:74ch;margin:0 0 24px;padding-left:16px;border-left:2px solid rgba(199,154,59,.55);}
+  .footrow{display:flex;flex-wrap:wrap;gap:9px 28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.13);font-family:'IBM Plex Mono',monospace;font-size:13px;}
+  footer.site a{color:var(--gold-soft);text-decoration:none;}
+  footer.site a:hover{text-decoration:underline;}
+  @media (max-width:620px){.doc-head{padding:26px 22px 24px;}.doc-body{padding:26px 22px 32px;}.cta{padding:26px 22px;}}
+  @media print{header.site,.banner,.cta,.back{display:none;}body{background:#fff;}.doc{border:none;margin:0;}}
+</style>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html">
+      <span class="brandmark"><span class="delta" aria-hidden="true"></span></span>
+      Perceptive Systems
+    </a>
+    <a class="back" href="index.html">← Back</a>
+  </div>
+</header>
+
+<div class="banner">REAL PUBLIC ADDENDUM — drafted from City of Knoxville Addendum No. 1, Existing Pool Deck Replacement for Inskip Pool and Park (Project No. 97538, Rebid), a public document, shown here as a demonstration</div>
+
+<div class="wrap">
+
+  <article class="doc">
+    <div class="doc-head">
+      <p class="kicker">Bid Change Brief</p>
+      <h1>Addendum No. 1 — Pool Deck Replacement, Inskip Pool and Park (Rebid)</h1>
+      <div class="meta">
+        <div><span>Source document</span>Addendum No. 1 — six Q&amp;A items, no revised forms</div>
+        <div><span>Project</span>City of Knoxville Project No. 97538</div>
+        <div><span>Read-back prepared for</span>A GC or concrete / site sub bidding the rebid</div>
+        <div><span>Bid date</span>UNCHANGED — 11:00 AM Eastern, Aug 10, 2026</div>
+      </div>
+    </div>
+
+    <div class="doc-body">
+
+      <div class="notice">
+        <p><strong>About this document.</strong> This is a plain-English summary prepared to help you organize and flag items in the source addendum. It is a reading aid for your team.</p>
+        <p><strong>The source document governs.</strong> Where this summary and the source document differ, the source document controls. Confirm every item against the original before you rely on it or submit anything.</p>
+        <p>This summary flags what I found on review. It is not a statement that nothing else changed. Items not flagged here have not been cleared.</p>
+        <p>This is organization support. It is not legal, tax, engineering, bonding, insurance, or estimating advice, and it is not a review of your pricing or your bid strategy. Perceptive Systems does not represent that any bid, form, or submission meets any agency's requirements, and does not guarantee any bid outcome.</p>
+        <p>Every summary is reviewed line by line by a person before delivery.</p>
+      </div>
+
+      <h2 class="sec">The short version</h2>
+      <p class="lede">The bid date did not move — and that's the first thing to know, because addenda that don't move dates get skimmed. This one shouldn't be. It deletes the prevailing-wage requirement outright (money comes <em>out</em> of your number), removes two alternates the drawings used to carry, buries a February 1 sitework constraint inside a completion answer, and — the item most worth a confirming email — deletes a section by a title that doesn't match what that section number contains in the Project Manual.</p>
+
+      <h2 class="sec">What changed that matters</h2>
+
+      <div class="item">
+        <h3>The prevailing-wage requirement is deleted — take that cost out</h3>
+        <p>The addendum states the Tennessee Prevailing Wage Act does not apply to this project, deletes the wage-requirements section in its entirety, and adds a catch-all: all references to prevailing wage requirements anywhere in the Contract Documents are of no force or effect. That catch-all matters, because wage language also sits in the Instructions to Bidders and in General Conditions ¶40 — both are swept by it. The addendum is explicit that bidders shall not include prevailing-wage compliance costs. If your labor pricing carried them, you're heavy against every bidder who read this.</p>
+        <span class="where">Addendum Item 3 · Instructions to Bidders (BD-4) · General Conditions ¶40 (BD-44)</span>
+      </div>
+
+      <div class="item">
+        <h3>A section-number mismatch worth one confirming email</h3>
+        <p>The addendum deletes "Section 01 41 15, 'Tennessee Prevailing Wage Requirements.'" But in the Project Manual, Section 01 41 15 is titled "Basic Regulatory Requirements" — building codes, asbestos handling, ASTM standards — and contains no wage language at all. The intent reads as striking wage requirements wherever they appear, and the catch-all sentence supports that. But on a literal reading, "01 41 15 deleted in its entirety" points at the codes section. Before you rely on either reading, confirm with the Purchasing Agent exactly which text is deleted. Two minutes of email now beats an argument about code-compliance scope later.</p>
+        <span class="where">Addendum Item 3 vs. Project Manual §01 41 15 and Table of Contents</span>
+      </div>
+
+      <div class="item">
+        <h3>Alternates B-1 and B-2 are gone — and the bid form never had them</h3>
+        <p>A bidder noticed the drawings referenced powder-coated (B-1) and stainless (B-2) railing alternates the bid form has no line for. The answer: all Alternate B references are removed; the details are stamped NOT USED on the current drawings. The bid form already matches — it carries only the Base Bid and the Alternate "A" deduct. The real instruction is hiding in the response: confirm you are pricing from Revision 2 of the drawings, dated 5/5/26. This is a rebid — if your takeoff started from an earlier set and priced a railing alternate, pull it out.</p>
+        <span class="where">Addendum Items 1–2 · Bid Form (BD-7) · §01 23 00 Schedule of Alternates</span>
+      </div>
+
+      <div class="item">
+        <h3>Demolition pricing is clarified — base bid carries it, Alternate A deducts it</h3>
+        <p>Demolition of the existing wood deck goes in your base bid total. Alternate "A" is the deduct if the Owner has its separate contractor do that demolition instead. Price the demo scope once, cleanly, so the deduct is a real number and not a guess — if the Owner takes the alternate, that's the number you live with.</p>
+        <span class="where">Addendum Item 1 (clarification paragraph) · §01 23 00 Alternate "A"</span>
+      </div>
+
+      <div class="item">
+        <h3>A February 1 sitework constraint is buried in the completion answer</h3>
+        <p>The bid form leaves calendar days blank for you to propose — and liquidated damages run $200 per calendar day. The addendum now gives you the boundaries: project complete by May 1, and any work disturbing soil done by February 1 so grass can establish before the pool opens. Disturb soil after February 1 and sodding is on you. That's a winter-sitework sequencing constraint dressed as a schedule note. Propose your calendar days — and sequence your earthwork — against those two dates.</p>
+        <span class="where">Addendum Item 4 · Bid Form (BD-8), calendar days + liquidated damages</span>
+      </div>
+
+      <div class="item">
+        <h3>Two risks stay on your side of the line — priced by assumption</h3>
+        <p>No railing quantity takeoff will be provided; quantities are yours to estimate from the documents and existing conditions. And no geotechnical report exists — footings are sized on an assumed 2,500 psf soil bearing value, and bidders are expected to price on that assumption. Neither is a change so much as a confirmation that the risk sits with you. Carry both knowingly, not accidentally.</p>
+        <span class="where">Addendum Items 2 and 5 · structural notes, Sheet S1</span>
+      </div>
+
+      <h2 class="sec">Forms and submissions it touched</h2>
+
+      <div class="item">
+        <h3>Acknowledge this addendum on the bid form</h3>
+        <p>The bid form has a block reading "Bidder acknowledges receipt of the following addendum" — list Addendum No. 1 there. A bid that fails to acknowledge an issued addendum can be rejected. Also note the addendum's own cover language: it becomes part of the contract documents and modifies the original specifications.</p>
+        <span class="where">Bid Form (BD-9) · Addendum No. 1 cover language · §00 91 13</span>
+      </div>
+
+      <div class="item">
+        <h3>The envelope requirements didn't change — re-check them anyway</h3>
+        <p>This package requires subcontractor listings (plumbing, HVAC, electrical, and masonry where applicable) with license numbers on the outside of the envelope, and the envelope must be marked with the project, opening date, and time. The addendum doesn't touch this — but it's the kind of mechanical requirement that gets missed in the final hour while the pricing changes above get absorbed. Re-check it as you seal.</p>
+        <span class="where">Outside-the-Envelope Form · Instructions to Bidders (BD-3/BD-4)</span>
+      </div>
+
+      <h2 class="sec">Deadlines — what moved, what didn't</h2>
+      <table class="dates">
+        <thead><tr><th>Item</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>Bid due</td><td class="now">UNCHANGED — 11:00 AM Eastern, Mon, Aug 10, 2026</td></tr>
+          <tr><td>Question deadline</td><td class="now">Passed — 4:30 PM, Aug 3, 2026</td></tr>
+          <tr><td>Project completion (stated in responses)</td><td class="now">By May 1</td></tr>
+          <tr><td>Soil-disturbing work (stated in responses)</td><td class="now">By Feb 1, or sodding required</td></tr>
+        </tbody>
+      </table>
+      <p style="margin:18px 0 0;color:var(--slate-soft);font-size:15px;">With questions closed, this addendum may be the final word — but nothing prevents the City from issuing another. Watch the City's bid page through bid morning.</p>
+
+      <h2 class="sec">Re-check before you submit</h2>
+      <ol class="recheck">
+        <li>Remove prevailing-wage compliance costs from your labor pricing — the addendum is explicit that bidders shall not include them.</li>
+        <li>Send the Purchasing Agent one confirming email on the Section 01 41 15 title mismatch, so the codes section's status is in writing.</li>
+        <li>Confirm your takeoff is built on drawings Revision 2, dated 5/5/26 — this is a rebid, and stale first-round sets are the likeliest source of a priced-in Alternate B that no longer exists.</li>
+        <li>Price demolition in the base bid and make the Alternate "A" deduct a deliberate number.</li>
+        <li>Propose calendar days that fit completion by May 1 and soil work by February 1 — with $200/day liquidated damages behind whatever number you write in.</li>
+        <li>Carry the railing-quantity and soil-bearing assumptions knowingly in your number.</li>
+        <li>List Addendum No. 1 in the acknowledgment block on BD-9, and re-check the outside-the-envelope subcontractor listings as you seal.</li>
+      </ol>
+
+      <p class="closing">Questions on anything above, reply and I'll point you to the exact item or page in the source documents. Whether to chase the deleted wage costs out of your number aggressively or conservatively is your call — I've flagged it, not decided it.</p>
+
+    </div>
+  </article>
+
+  <div class="cta">
+    <h2>Want this on your addendum?</h2>
+    <p>Send one addendum and get a Brief like this back. Same business day if received before 11am Central, next morning otherwise. Weekends included during the founding period.</p>
+    <a class="btn" href="https://tally.so/r/NpvQBb">Start a Bid Change Brief — $99</a>
+  </div>
+
+</div>
+
+<footer class="site">
+  <div class="wrap">
+    <p class="disclaimer">Perceptive Systems provides administrative organization support. It is not legal, tax, engineering, bonding, insurance, or estimating advice. The source document governs. Perceptive Systems does not guarantee bid compliance, responsiveness, or award.</p>
+    <div class="footrow">
+      <span>Perceptive Systems</span>
+      <a href="mailto:roger@perceptive-systems.com">roger@perceptive-systems.com</a>
+      <span>2757 Trasbin Ct, Thompsons Station, TN 37179-2322</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
